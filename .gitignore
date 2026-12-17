@@ -1,0 +1,19 @@
+# Local build output and editor state
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+TestResults/
+coverage/
+*.log
+
+# Local credentials and overrides
+.env
+.env.*
+!.env.example
+appsettings.*.local.json
+appsettings.Production.json
+*.pfx
+*.p12
+*.key
